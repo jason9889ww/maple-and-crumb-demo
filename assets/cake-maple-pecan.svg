@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-label="Maple pecan layer cake with salted maple drip and candied pecans">
+  <defs>
+    <linearGradient id="mp-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fbf0e2"/>
+      <stop offset="1" stop-color="#f2ddc2"/>
+    </linearGradient>
+    <linearGradient id="mp-sponge" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#c9924f"/>
+      <stop offset="1" stop-color="#ab7739"/>
+    </linearGradient>
+    <linearGradient id="mp-drip" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#c97f2e"/>
+      <stop offset="1" stop-color="#a8621d"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="400" fill="url(#mp-bg)"/>
+  <circle cx="200" cy="194" r="152" fill="#ffffff" opacity=".4"/>
+
+  <ellipse cx="200" cy="332" rx="140" ry="26" fill="#000" opacity=".07"/>
+  <ellipse cx="200" cy="326" rx="136" ry="24" fill="#fffaf2"/>
+  <ellipse cx="200" cy="322" rx="110" ry="17" fill="#f4e6d2"/>
+
+  <!-- body: 3 sponge layers with maple buttercream -->
+  <path d="M112 164h176v144a14 14 0 0 1-14 14H126a14 14 0 0 1-14-14z" fill="url(#mp-sponge)"/>
+  <rect x="112" y="200" width="176" height="18" fill="#fdf2e0"/>
+  <rect x="112" y="252" width="176" height="18" fill="#fdf2e0"/>
+  <rect x="112" y="164" width="26" height="158" fill="#fff" opacity=".12"/>
+  <g fill="#8a5a3b" opacity=".35">
+    <circle cx="158" cy="186" r="3"/><circle cx="228" cy="182" r="2.6"/><circle cx="262" cy="192" r="3"/>
+    <circle cx="150" cy="238" r="2.8"/><circle cx="216" cy="234" r="3"/><circle cx="264" cy="240" r="2.6"/>
+    <circle cx="164" cy="292" r="3"/><circle cx="230" cy="296" r="2.8"/>
+  </g>
+
+  <!-- maple drip -->
+  <path d="M102 160a14 14 0 0 1 14-14h168a14 14 0 0 1 14 14v16H102z" fill="url(#mp-drip)"/>
+  <path d="M102 176h196v6H102z" fill="#a8621d"/>
+  <path d="M124 180v34a10 10 0 0 0 20 0v-34z" fill="#a8621d"/>
+  <path d="M162 180v52a10 10 0 0 0 20 0v-52z" fill="#a8621d"/>
+  <path d="M204 180v28a10 10 0 0 0 20 0v-28z" fill="#a8621d"/>
+  <path d="M248 180v44a10 10 0 0 0 20 0v-44z" fill="#a8621d"/>
+  <ellipse cx="200" cy="158" rx="98" ry="14" fill="#d78b34"/>
+  <ellipse cx="200" cy="156" rx="84" ry="10" fill="#e09a41" opacity=".8"/>
+
+  <!-- swirls of buttercream on top -->
+  <g fill="#fdf6ea">
+    <ellipse cx="148" cy="146" rx="18" ry="10"/>
+    <ellipse cx="200" cy="140" rx="20" ry="11"/>
+    <ellipse cx="252" cy="146" rx="18" ry="10"/>
+  </g>
+
+  <!-- candied pecans -->
+  <g>
+    <g transform="translate(148 134) rotate(-14)">
+      <ellipse rx="15" ry="10" fill="#a9743f"/>
+      <path d="M-11 0h22M-7 -5c4 3 4 7 0 10M7 -5c-4 3-4 7 0 10" stroke="#7f4f26" stroke-width="1.8" fill="none"/>
+    </g>
+    <g transform="translate(200 126) rotate(8)">
+      <ellipse rx="16" ry="11" fill="#b57e46"/>
+      <path d="M-12 0h24M-8 -6c5 4 5 8 0 12M8 -6c-5 4-5 8 0 12" stroke="#8a5a2c" stroke-width="1.8" fill="none"/>
+    </g>
+    <g transform="translate(252 134) rotate(18)">
+      <ellipse rx="14" ry="9.5" fill="#a9743f"/>
+      <path d="M-10 0h20M-6 -5c4 3 4 7 0 10M6 -5c-4 3-4 7 0 10" stroke="#7f4f26" stroke-width="1.7" fill="none"/>
+    </g>
+  </g>
+
+  <!-- maple leaf topper -->
+  <g transform="translate(200 96) scale(.62)" fill="#c0392b">
+    <path d="M0-40l7 15 13-6-5 15 16-3-9 13 17 3-14 9 12 11-18 1 4 15-14-8-2 18-2-18-14 8 4-15-18-1 12-11-14-9 17-3-9-13 16 3-5-15 13 6z"/>
+    <rect x="-2.5" y="30" width="5" height="18" rx="2.5"/>
+  </g>
+
+  <circle cx="72" cy="112" r="5" fill="#dfb87f" opacity=".9"/>
+  <circle cx="332" cy="100" r="6" fill="#d9ae72" opacity=".8"/>
+  <circle cx="326" cy="246" r="4.5" fill="#d9ae72" opacity=".6"/>
+  <circle cx="66" cy="238" r="4" fill="#dfb87f" opacity=".7"/>
+</svg>

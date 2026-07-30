@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-label="Fresh berry tart with vanilla custard">
+  <defs>
+    <linearGradient id="bt-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f2eef6"/>
+      <stop offset="1" stop-color="#e6e0ee"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="400" fill="url(#bt-bg)"/>
+  <circle cx="200" cy="196" r="150" fill="#ffffff" opacity=".45"/>
+
+  <ellipse cx="200" cy="306" rx="140" ry="38" fill="#000" opacity=".05"/>
+  <ellipse cx="200" cy="298" rx="136" ry="36" fill="#fdfbff"/>
+
+  <!-- tart shell side -->
+  <path d="M92 214h216l-14 44a20 20 0 0 1-19 14H125a20 20 0 0 1-19-14z" fill="#d8a765"/>
+  <g fill="#c99754">
+    <rect x="100" y="216" width="12" height="54" rx="6"/>
+    <rect x="126" y="216" width="12" height="56" rx="6"/>
+    <rect x="152" y="216" width="12" height="56" rx="6"/>
+    <rect x="178" y="216" width="12" height="56" rx="6"/>
+    <rect x="204" y="216" width="12" height="56" rx="6"/>
+    <rect x="230" y="216" width="12" height="56" rx="6"/>
+    <rect x="256" y="216" width="12" height="56" rx="6"/>
+    <rect x="282" y="216" width="12" height="54" rx="6"/>
+  </g>
+  <ellipse cx="200" cy="214" rx="108" ry="28" fill="#e3b775"/>
+  <ellipse cx="200" cy="210" rx="96" ry="24" fill="#fdf6e6"/>
+
+  <!-- berries piled on custard -->
+  <g>
+    <!-- blueberries -->
+    <g fill="#4e5c96">
+      <circle cx="140" cy="204" r="13"/><circle cx="176" cy="214" r="12"/><circle cx="252" cy="212" r="13"/>
+      <circle cx="284" cy="200" r="11"/><circle cx="212" cy="220" r="11"/>
+    </g>
+    <g fill="#6b79b3" opacity=".7">
+      <circle cx="136" cy="199" r="3.4"/><circle cx="172" cy="209" r="3"/><circle cx="248" cy="207" r="3.4"/>
+    </g>
+    <!-- raspberries -->
+    <g fill="#c1455c">
+      <g transform="translate(196 190)"><circle cx="-7" cy="-4" r="6"/><circle cx="0" cy="-8" r="6"/><circle cx="7" cy="-4" r="6"/><circle cx="-4" cy="3" r="6"/><circle cx="4" cy="3" r="6"/></g>
+      <g transform="translate(158 186) scale(.9)"><circle cx="-7" cy="-4" r="6"/><circle cx="0" cy="-8" r="6"/><circle cx="7" cy="-4" r="6"/><circle cx="-4" cy="3" r="6"/><circle cx="4" cy="3" r="6"/></g>
+      <g transform="translate(266 190) scale(.9)"><circle cx="-7" cy="-4" r="6"/><circle cx="0" cy="-8" r="6"/><circle cx="7" cy="-4" r="6"/><circle cx="-4" cy="3" r="6"/><circle cx="4" cy="3" r="6"/></g>
+    </g>
+    <!-- blackberries -->
+    <g fill="#3f3350">
+      <g transform="translate(228 188)"><circle cx="-6" cy="-5" r="5.4"/><circle cx="1" cy="-9" r="5.4"/><circle cx="7" cy="-3" r="5.4"/><circle cx="-2" cy="2" r="5.4"/><circle cx="5" cy="5" r="5.4"/></g>
+    </g>
+    <!-- strawberry half -->
+    <g transform="translate(200 168)">
+      <path d="M0 -14c11 0 17 8 17 16s-7 16-17 16-17-8-17-16 6-16 17-16z" fill="#e05a6d"/>
+      <path d="M0 -8c7 0 11 5 11 10s-5 11-11 11-11-6-11-11 4-10 11-10z" fill="#f3a6ae"/>
+    </g>
+  </g>
+
+  <!-- mint -->
+  <path d="M244 168c14-12 28-10 33-3-11 6-24 7-33 3z" fill="#7c9473"/>
+  <path d="M156 166c-13-11-26-9-30-2 10 5 22 6 30 2z" fill="#8aa37f"/>
+
+  <!-- icing sugar dust -->
+  <g fill="#fff" opacity=".75">
+    <circle cx="184" cy="150" r="2.4"/><circle cx="216" cy="146" r="2"/><circle cx="200" cy="138" r="1.8"/>
+    <circle cx="240" cy="152" r="2"/><circle cx="162" cy="152" r="2.2"/>
+  </g>
+
+  <circle cx="72" cy="120" r="5" fill="#c9bedb" opacity=".9"/>
+  <circle cx="334" cy="108" r="6" fill="#c0b3d4" opacity=".8"/>
+  <circle cx="62" cy="238" r="4.5" fill="#c9bedb" opacity=".65"/>
+</svg>

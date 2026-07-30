@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 460" role="img" aria-label="Illustration of the baker in an apron holding a finished layer cake">
+  <defs>
+    <linearGradient id="bk-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f7e9dc"/>
+      <stop offset="1" stop-color="#eed6bf"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="460" rx="0" fill="url(#bk-bg)"/>
+
+  <!-- kitchen backdrop: shelf + jars -->
+  <rect x="40" y="96" width="320" height="8" rx="4" fill="#d8bda0"/>
+  <g>
+    <rect x="72" y="56" width="34" height="40" rx="6" fill="#fdf6ea"/>
+    <rect x="72" y="76" width="34" height="20" rx="4" fill="#e9d4b4"/>
+    <rect x="70" y="50" width="38" height="8" rx="4" fill="#b9784f"/>
+    <rect x="122" y="62" width="30" height="34" rx="6" fill="#fdf6ea"/>
+    <rect x="122" y="80" width="30" height="16" rx="4" fill="#e0c49f"/>
+    <rect x="120" y="56" width="34" height="8" rx="4" fill="#b9784f"/>
+  </g>
+  <!-- hanging whisk + spoon -->
+  <g stroke="#c69c74" stroke-width="3" fill="none">
+    <path d="M268 42v18"/><path d="M306 42v14"/>
+  </g>
+  <path d="M268 60c-9 0-14 8-14 18s6 18 14 18 14-8 14-18-5-18-14-18z" fill="none" stroke="#c9a37c" stroke-width="3"/>
+  <path d="M262 66v42M274 66v42M268 62v46" stroke="#c9a37c" stroke-width="2.4" fill="none"/>
+  <g fill="#c69c74"><ellipse cx="306" cy="66" rx="9" ry="12"/><rect x="303" y="76" width="6" height="30" rx="3"/></g>
+
+  <!-- body -->
+  <path d="M120 460c0-72 36-118 80-118s80 46 80 118z" fill="#4a3a52"/>
+  <!-- apron -->
+  <path d="M158 356c0-14 18-22 42-22s42 8 42 22v104H158z" fill="#f6ece0"/>
+  <path d="M158 400h84v60h-84z" fill="#efe0cf"/>
+  <path d="M170 336l30 18 30-18" stroke="#e6d3bd" stroke-width="7" fill="none" stroke-linecap="round"/>
+  <rect x="176" y="410" width="48" height="34" rx="6" fill="#e2cdb4"/>
+  <path d="M186 424h28" stroke="#cdb497" stroke-width="3" stroke-linecap="round"/>
+
+  <!-- arms holding a cake stand -->
+  <path d="M136 372c-6-24 4-42 16-46l14 34z" fill="#4a3a52"/>
+  <path d="M264 372c6-24-4-42-16-46l-14 34z" fill="#4a3a52"/>
+  <circle cx="146" cy="330" r="15" fill="#e8b58f"/>
+  <circle cx="254" cy="330" r="15" fill="#e8b58f"/>
+
+  <!-- cake on a small board -->
+  <ellipse cx="200" cy="330" rx="66" ry="10" fill="#e9d4b4"/>
+  <path d="M152 264h96v58a10 10 0 0 1-10 10h-76a10 10 0 0 1-10-10z" fill="#c9924f"/>
+  <rect x="152" y="286" width="96" height="12" fill="#fdf2e0"/>
+  <path d="M146 262a12 12 0 0 1 12-12h84a12 12 0 0 1 12 12v10H146z" fill="#c97f2e"/>
+  <path d="M168 274v18a8 8 0 0 0 16 0v-18z" fill="#c97f2e"/>
+  <path d="M212 274v22a8 8 0 0 0 16 0v-22z" fill="#c97f2e"/>
+  <ellipse cx="200" cy="258" rx="52" ry="8" fill="#d78b34"/>
+  <circle cx="182" cy="248" r="8" fill="#c1455c"/>
+  <circle cx="200" cy="244" r="9" fill="#a93a51"/>
+  <circle cx="218" cy="249" r="7.5" fill="#c1455c"/>
+  <path d="M208 246c10-8 18-6 21-1-7 4-15 4-21 1z" fill="#7c9473"/>
+
+  <!-- head -->
+  <circle cx="200" cy="196" r="46" fill="#f0bf98"/>
+  <path d="M154 192c0-30 20-46 46-46s46 16 46 46c-10-8-26-12-46-12s-36 4-46 12z" fill="#3f3229"/>
+  <!-- chef cap / bandana -->
+  <path d="M146 178c0-30 24-50 54-50s54 20 54 50c-12-10-30-16-54-16s-42 6-54 16z" fill="#fdf6ea"/>
+  <path d="M144 172h112a10 10 0 0 1 0 20H144a10 10 0 0 1 0-20z" fill="#e8a7a0"/>
+  <path d="M144 176h112v5H144z" fill="#dd9b93" opacity=".7"/>
+  <!-- face -->
+  <circle cx="184" cy="200" r="4" fill="#3f3229"/>
+  <circle cx="216" cy="200" r="4" fill="#3f3229"/>
+  <path d="M188 216c5 6 19 6 24 0" stroke="#c07a5a" stroke-width="4" fill="none" stroke-linecap="round"/>
+  <circle cx="168" cy="212" r="7" fill="#e8a7a0" opacity=".55"/>
+  <circle cx="232" cy="212" r="7" fill="#e8a7a0" opacity=".55"/>
+
+  <!-- flour dust -->
+  <g fill="#fff" opacity=".7">
+    <circle cx="96" cy="286" r="4"/><circle cx="308" cy="272" r="5"/><circle cx="88" cy="352" r="3.4"/>
+    <circle cx="318" cy="358" r="4"/><circle cx="72" cy="200" r="3.4"/><circle cx="330" cy="196" r="3"/>
+  </g>
+</svg>

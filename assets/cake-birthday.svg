@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-label="Funfetti birthday cake with candles and sprinkles">
+  <defs>
+    <linearGradient id="bd-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fdf1f4"/>
+      <stop offset="1" stop-color="#f6e2e9"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="400" fill="url(#bd-bg)"/>
+  <circle cx="200" cy="196" r="150" fill="#ffffff" opacity=".45"/>
+
+  <ellipse cx="200" cy="332" rx="140" ry="26" fill="#000" opacity=".06"/>
+  <ellipse cx="200" cy="326" rx="136" ry="24" fill="#fffbfc"/>
+  <ellipse cx="200" cy="322" rx="110" ry="17" fill="#f7e7ec"/>
+
+  <!-- body: pink buttercream -->
+  <path d="M114 176h172v132a14 14 0 0 1-14 14H128a14 14 0 0 1-14-14z" fill="#f6cdd6"/>
+  <rect x="114" y="176" width="24" height="146" fill="#fff" opacity=".38"/>
+  <!-- ombre band -->
+  <path d="M114 250h172v58a14 14 0 0 1-14 14H128a14 14 0 0 1-14-14z" fill="#efb3c2"/>
+  <path d="M114 288h172v20a14 14 0 0 1-14 14H128a14 14 0 0 1-14-14z" fill="#e79aae"/>
+
+  <!-- confetti sprinkles on the sides -->
+  <g>
+    <rect x="146" y="196" width="12" height="4.6" rx="2.3" fill="#f6d95a" transform="rotate(-24 152 198)"/>
+    <rect x="196" y="204" width="12" height="4.6" rx="2.3" fill="#7c9473" transform="rotate(16 202 206)"/>
+    <rect x="246" y="194" width="12" height="4.6" rx="2.3" fill="#5c6ba8" transform="rotate(-8 252 196)"/>
+    <rect x="164" y="230" width="12" height="4.6" rx="2.3" fill="#d9773c" transform="rotate(32 170 232)"/>
+    <rect x="226" y="236" width="12" height="4.6" rx="2.3" fill="#f6d95a" transform="rotate(-18 232 238)"/>
+    <rect x="140" y="266" width="12" height="4.6" rx="2.3" fill="#5c6ba8" transform="rotate(12 146 268)"/>
+    <rect x="196" y="272" width="12" height="4.6" rx="2.3" fill="#7c9473" transform="rotate(-28 202 274)"/>
+    <rect x="256" y="264" width="12" height="4.6" rx="2.3" fill="#d9773c" transform="rotate(22 262 266)"/>
+    <rect x="170" y="300" width="12" height="4.6" rx="2.3" fill="#f6d95a" transform="rotate(-14 176 302)"/>
+    <rect x="232" y="302" width="12" height="4.6" rx="2.3" fill="#5c6ba8" transform="rotate(26 238 304)"/>
+  </g>
+
+  <!-- top -->
+  <ellipse cx="200" cy="176" rx="86" ry="14" fill="#fbdde4"/>
+  <ellipse cx="200" cy="174" rx="74" ry="10" fill="#fdeaef"/>
+  <!-- piped rosettes on top edge -->
+  <g fill="#fdeaef">
+    <circle cx="132" cy="174" r="10"/><circle cx="158" cy="168" r="10"/><circle cx="186" cy="165" r="10"/>
+    <circle cx="214" cy="165" r="10"/><circle cx="242" cy="168" r="10"/><circle cx="268" cy="174" r="10"/>
+  </g>
+
+  <!-- candles -->
+  <g>
+    <rect x="164" y="120" width="9" height="46" rx="4.5" fill="#fff8f2"/>
+    <path d="M164 128h9v8h-9z" fill="#e79aae"/><path d="M164 144h9v8h-9z" fill="#e79aae"/>
+    <rect x="196" y="110" width="9" height="56" rx="4.5" fill="#fff8f2"/>
+    <path d="M196 120h9v8h-9z" fill="#7c9473"/><path d="M196 138h9v8h-9z" fill="#7c9473"/>
+    <rect x="228" y="122" width="9" height="44" rx="4.5" fill="#fff8f2"/>
+    <path d="M228 130h9v8h-9z" fill="#5c6ba8"/><path d="M228 146h9v8h-9z" fill="#5c6ba8"/>
+    <!-- flames -->
+    <g>
+      <path d="M168.5 104c6 6 6 12 0 14-6-2-6-8 0-14z" fill="#f2a93b"/>
+      <path d="M168.5 108c3 3 3 7 0 8-3-1-3-5 0-8z" fill="#fbe08a"/>
+      <path d="M200.5 94c6 6 6 12 0 14-6-2-6-8 0-14z" fill="#f2a93b"/>
+      <path d="M200.5 98c3 3 3 7 0 8-3-1-3-5 0-8z" fill="#fbe08a"/>
+      <path d="M232.5 106c6 6 6 12 0 14-6-2-6-8 0-14z" fill="#f2a93b"/>
+      <path d="M232.5 110c3 3 3 7 0 8-3-1-3-5 0-8z" fill="#fbe08a"/>
+    </g>
+  </g>
+
+  <!-- floating confetti -->
+  <g opacity=".8">
+    <rect x="78" y="118" width="14" height="5" rx="2.5" fill="#e79aae" transform="rotate(-30 85 120)"/>
+    <rect x="312" y="106" width="14" height="5" rx="2.5" fill="#f6d95a" transform="rotate(24 319 108)"/>
+    <rect x="64" y="228" width="13" height="5" rx="2.5" fill="#5c6ba8" transform="rotate(14 70 230)"/>
+    <rect x="322" y="240" width="13" height="5" rx="2.5" fill="#7c9473" transform="rotate(-20 328 242)"/>
+  </g>
+</svg>

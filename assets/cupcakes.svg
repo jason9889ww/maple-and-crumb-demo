@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-label="Three buttercream cupcakes with sprinkles">
+  <defs>
+    <linearGradient id="cc-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f4eef8"/>
+      <stop offset="1" stop-color="#ece2f2"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="400" fill="url(#cc-bg)"/>
+  <circle cx="200" cy="196" r="150" fill="#ffffff" opacity=".42"/>
+
+  <ellipse cx="200" cy="322" rx="146" ry="24" fill="#000" opacity=".05"/>
+  <ellipse cx="200" cy="316" rx="142" ry="22" fill="#fdfaff"/>
+
+  <!-- left cupcake -->
+  <g transform="translate(96 168) scale(.86)">
+    <path d="M-34 22h68l-9 66a10 10 0 0 1-10 9h-30a10 10 0 0 1-10-9z" fill="#e6a58f"/>
+    <g fill="#d68f78">
+      <rect x="-30" y="22" width="7" height="74" rx="3"/>
+      <rect x="-12" y="22" width="7" height="76" rx="3"/>
+      <rect x="6" y="22" width="7" height="76" rx="3"/>
+      <rect x="23" y="22" width="7" height="74" rx="3"/>
+    </g>
+    <ellipse cx="0" cy="22" rx="35" ry="7" fill="#f0b9a4"/>
+    <path d="M-33 22c0-16 12-24 33-24s33 8 33 24z" fill="#f7dfe4"/>
+    <ellipse cx="0" cy="-8" rx="27" ry="14" fill="#fbeaee"/>
+    <ellipse cx="0" cy="-26" rx="19" ry="12" fill="#f7dfe4"/>
+    <ellipse cx="0" cy="-40" rx="11" ry="9" fill="#fbeaee"/>
+    <circle cx="0" cy="-52" r="6" fill="#dd4257"/>
+    <g fill="#c1455c"><circle cx="-16" cy="-14" r="2.4"/><circle cx="12" cy="-22" r="2.4"/><circle cx="18" cy="-4" r="2.4"/></g>
+  </g>
+
+  <!-- centre cupcake (tallest) -->
+  <g transform="translate(200 176)">
+    <path d="M-38 24h76l-10 74a11 11 0 0 1-11 10h-34a11 11 0 0 1-11-10z" fill="#8a5a3b"/>
+    <g fill="#754a2f">
+      <rect x="-33" y="24" width="8" height="82" rx="4"/>
+      <rect x="-13" y="24" width="8" height="84" rx="4"/>
+      <rect x="7" y="24" width="8" height="84" rx="4"/>
+      <rect x="25" y="24" width="8" height="82" rx="4"/>
+    </g>
+    <ellipse cx="0" cy="24" rx="39" ry="8" fill="#9d6a48"/>
+    <path d="M-37 24c0-18 14-27 37-27s37 9 37 27z" fill="#6b4430"/>
+    <ellipse cx="0" cy="-10" rx="31" ry="15" fill="#fdf3ec"/>
+    <ellipse cx="0" cy="-30" rx="22" ry="13" fill="#f8e7dc"/>
+    <ellipse cx="0" cy="-46" rx="13" ry="10" fill="#fdf3ec"/>
+    <path d="M-2 -66c0-6 9-6 9 0l-4 10z" fill="#f8e7dc"/>
+    <g>
+      <path d="M4 -68c8 0 13 6 13 12s-5 13-13 13-13-7-13-13 5-12 13-12z" fill="#dd4257" transform="translate(-4 -4) scale(.8)"/>
+    </g>
+    <g fill="#d9773c"><circle cx="-18" cy="-16" r="2.6"/><circle cx="14" cy="-24" r="2.6"/><circle cx="20" cy="-6" r="2.6"/><circle cx="-8" cy="-2" r="2.6"/></g>
+  </g>
+
+  <!-- right cupcake -->
+  <g transform="translate(302 170) scale(.82)">
+    <path d="M-34 22h68l-9 66a10 10 0 0 1-10 9h-30a10 10 0 0 1-10-9z" fill="#7c9473"/>
+    <g fill="#6b8263">
+      <rect x="-30" y="22" width="7" height="74" rx="3"/>
+      <rect x="-12" y="22" width="7" height="76" rx="3"/>
+      <rect x="6" y="22" width="7" height="76" rx="3"/>
+      <rect x="23" y="22" width="7" height="74" rx="3"/>
+    </g>
+    <ellipse cx="0" cy="22" rx="35" ry="7" fill="#8ba382"/>
+    <path d="M-33 22c0-16 12-24 33-24s33 8 33 24z" fill="#e9dcc4"/>
+    <ellipse cx="0" cy="-8" rx="27" ry="14" fill="#f6ecd8"/>
+    <ellipse cx="0" cy="-26" rx="19" ry="12" fill="#e9dcc4"/>
+    <ellipse cx="0" cy="-40" rx="11" ry="9" fill="#f6ecd8"/>
+    <circle cx="0" cy="-51" r="5.5" fill="#5c6ba8"/>
+    <g fill="#b9784f"><circle cx="-15" cy="-14" r="2.4"/><circle cx="13" cy="-21" r="2.4"/><circle cx="17" cy="-3" r="2.4"/></g>
+  </g>
+
+  <circle cx="66" cy="112" r="5" fill="#cdb9dd" opacity=".9"/>
+  <circle cx="338" cy="100" r="6" fill="#c6b0d8" opacity=".8"/>
+  <circle cx="60" cy="252" r="4.5" fill="#cdb9dd" opacity=".7"/>
+  <circle cx="344" cy="248" r="4" fill="#c6b0d8" opacity=".6"/>
+</svg>

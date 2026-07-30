@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-label="Strawberry vanilla cream cake topped with fresh strawberries">
+  <defs>
+    <linearGradient id="sb-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fdeef0"/>
+      <stop offset="1" stop-color="#f7dbdd"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="400" height="400" fill="url(#sb-bg)"/>
+  <circle cx="200" cy="196" r="150" fill="#ffffff" opacity=".42"/>
+
+  <ellipse cx="200" cy="330" rx="142" ry="26" fill="#000" opacity=".06"/>
+  <ellipse cx="200" cy="324" rx="138" ry="24" fill="#fffaf8"/>
+  <ellipse cx="200" cy="320" rx="112" ry="17" fill="#f6e6e6"/>
+
+  <!-- frosted body -->
+  <path d="M114 168h172v138a14 14 0 0 1-14 14H128a14 14 0 0 1-14-14z" fill="#fdf3ec"/>
+  <!-- visible cream + sponge stripes through a semi-naked frosting -->
+  <rect x="114" y="200" width="172" height="14" fill="#f6d8d4"/>
+  <rect x="114" y="248" width="172" height="14" fill="#f6d8d4"/>
+  <rect x="114" y="182" width="172" height="10" fill="#f1e3cf" opacity=".8"/>
+  <rect x="114" y="228" width="172" height="10" fill="#f1e3cf" opacity=".8"/>
+  <rect x="114" y="276" width="172" height="10" fill="#f1e3cf" opacity=".8"/>
+  <rect x="114" y="168" width="24" height="152" fill="#fff" opacity=".55"/>
+  <path d="M114 168h172v138a14 14 0 0 1-14 14H128a14 14 0 0 1-14-14z" fill="#fff" opacity=".18"/>
+
+  <!-- swirl top -->
+  <ellipse cx="200" cy="168" rx="88" ry="13" fill="#fffaf6"/>
+  <path d="M124 168c8-9 24-14 40-11-14 5-24 8-40 11z" fill="#f7e2dc" opacity=".9"/>
+  <g fill="#fffdfb">
+    <ellipse cx="146" cy="160" rx="17" ry="9"/>
+    <ellipse cx="182" cy="156" rx="18" ry="9"/>
+    <ellipse cx="218" cy="156" rx="18" ry="9"/>
+    <ellipse cx="252" cy="160" rx="17" ry="9"/>
+  </g>
+
+  <!-- strawberries -->
+  <g>
+    <path d="M164 152c11 0 18 8 18 17s-8 19-18 19-18-10-18-19 7-17 18-17z" fill="#dd4257"/>
+    <path d="M152 152h24l-4-8h-16z" fill="#7c9473"/>
+    <circle cx="160" cy="164" r="1.6" fill="#ffd9c9"/>
+    <circle cx="170" cy="170" r="1.6" fill="#ffd9c9"/>
+    <circle cx="163" cy="176" r="1.6" fill="#ffd9c9"/>
+  </g>
+  <g>
+    <path d="M204 140c13 0 21 9 21 20s-9 22-21 22-21-11-21-22 8-20 21-20z" fill="#c93a4e"/>
+    <path d="M190 140h28l-5-9h-18z" fill="#6f8a67"/>
+    <circle cx="199" cy="154" r="1.8" fill="#ffd9c9"/>
+    <circle cx="211" cy="161" r="1.8" fill="#ffd9c9"/>
+    <circle cx="202" cy="168" r="1.8" fill="#ffd9c9"/>
+  </g>
+  <g>
+    <path d="M242 154c10 0 17 7 17 16s-7 17-17 17-17-8-17-17 7-16 17-16z" fill="#dd4257"/>
+    <path d="M231 154h22l-4-8h-14z" fill="#7c9473"/>
+    <circle cx="239" cy="165" r="1.5" fill="#ffd9c9"/>
+    <circle cx="247" cy="171" r="1.5" fill="#ffd9c9"/>
+  </g>
+
+  <circle cx="80" cy="128" r="5" fill="#f0b6b8" opacity=".9"/>
+  <circle cx="326" cy="112" r="6" fill="#eaa9ac" opacity=".8"/>
+  <circle cx="318" cy="248" r="4.5" fill="#eeb2b4" opacity=".7"/>
+  <circle cx="74" cy="244" r="4" fill="#eeb2b4" opacity=".7"/>
+</svg>

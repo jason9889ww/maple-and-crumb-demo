@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Maple and Crumb logo: a cake slice with a maple leaf">
+  <circle cx="32" cy="32" r="30" fill="#8a5a3b"/>
+  <circle cx="32" cy="32" r="26" fill="none" stroke="#f6d9d2" stroke-width="1.6" opacity=".7"/>
+  <!-- cake slice -->
+  <path d="M18 34h28v13a4 4 0 0 1-4 4H22a4 4 0 0 1-4-4z" fill="#f6ecdd"/>
+  <rect x="18" y="38.5" width="28" height="3.6" fill="#e8a7a0"/>
+  <path d="M16 33a4 4 0 0 1 4-4h24a4 4 0 0 1 4 4v1.6H16z" fill="#d9773c"/>
+  <path d="M24 34.6v4.4a2.4 2.4 0 0 0 4.8 0v-4.4z" fill="#d9773c"/>
+  <path d="M36 34.6v5.6a2.4 2.4 0 0 0 4.8 0v-5.6z" fill="#d9773c"/>
+  <!-- maple leaf topper -->
+  <g transform="translate(32 20) scale(.30)" fill="#e05a4f">
+    <path d="M0-40l7 15 13-6-5 15 16-3-9 13 17 3-14 9 12 11-18 1 4 15-14-8-2 18-2-18-14 8 4-15-18-1 12-11-14-9 17-3-9-13 16 3-5-15 13 6z"/>
+    <rect x="-3" y="30" width="6" height="20" rx="3"/>
+  </g>
+</svg>

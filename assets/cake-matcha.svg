@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-label="Matcha cream roll cake slices">
+  <defs>
+    <linearGradient id="mt-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#eef3e8"/>
+      <stop offset="1" stop-color="#dfe8d6"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="400" fill="url(#mt-bg)"/>
+  <circle cx="200" cy="196" r="150" fill="#ffffff" opacity=".45"/>
+
+  <ellipse cx="200" cy="304" rx="140" ry="38" fill="#000" opacity=".05"/>
+  <ellipse cx="200" cy="296" rx="136" ry="36" fill="#fcfdfa"/>
+  <ellipse cx="200" cy="292" rx="106" ry="26" fill="#eef2e9"/>
+
+  <!-- back slice (lying down) -->
+  <g transform="translate(268 214)">
+    <rect x="-46" y="-34" width="92" height="68" rx="12" fill="#a8bf83"/>
+    <ellipse cx="-46" cy="0" rx="13" ry="34" fill="#b8cc96"/>
+    <!-- spiral face -->
+    <g transform="translate(46 0)">
+      <ellipse rx="13" ry="34" fill="#b8cc96"/>
+      <path d="M0 -26c12 4 12 18 0 22s-12-14 0-18" fill="none" stroke="#fdfaf0" stroke-width="7" stroke-linecap="round"/>
+    </g>
+    <path d="M-46 -34h92" stroke="#c2d4a4" stroke-width="4" stroke-linecap="round"/>
+  </g>
+
+  <!-- front standing slice: spiral visible -->
+  <g transform="translate(150 208)">
+    <ellipse cx="0" cy="42" rx="66" ry="12" fill="#000" opacity=".06"/>
+    <circle r="62" fill="#9db878"/>
+    <circle r="55" fill="#fdfaf0"/>
+    <!-- rolled sponge spiral -->
+    <path d="M0 -50a50 50 0 1 1 -35 85" fill="none" stroke="#9db878" stroke-width="13" stroke-linecap="round"/>
+    <path d="M0 -30a30 30 0 1 1 -21 51" fill="none" stroke="#9db878" stroke-width="12" stroke-linecap="round"/>
+    <path d="M0 -12a12 12 0 1 1 -8 20" fill="none" stroke="#9db878" stroke-width="10" stroke-linecap="round"/>
+    <circle r="4" fill="#9db878"/>
+    <circle r="62" fill="none" stroke="#8aa565" stroke-width="3"/>
+  </g>
+
+  <!-- matcha dust -->
+  <g fill="#7c9473" opacity=".55">
+    <circle cx="120" cy="288" r="2.6"/><circle cx="146" cy="292" r="2"/><circle cx="176" cy="286" r="2.4"/>
+    <circle cx="236" cy="290" r="2.2"/><circle cx="268" cy="286" r="2.6"/><circle cx="292" cy="291" r="2"/>
+  </g>
+
+  <!-- red bean garnish -->
+  <g fill="#8b4a52">
+    <ellipse cx="196" cy="140" rx="7" ry="5.4" transform="rotate(-12 196 140)"/>
+    <ellipse cx="210" cy="132" rx="7" ry="5.4" transform="rotate(16 210 132)"/>
+    <ellipse cx="222" cy="142" rx="6.4" ry="5" transform="rotate(-6 222 142)"/>
+  </g>
+  <path d="M232 134c12-10 24-8 28-2-9 5-20 6-28 2z" fill="#7c9473"/>
+
+  <circle cx="74" cy="116" r="5" fill="#bccfa8" opacity=".9"/>
+  <circle cx="332" cy="102" r="6" fill="#b3c99d" opacity=".8"/>
+  <circle cx="60" cy="234" r="4.5" fill="#bccfa8" opacity=".7"/>
+</svg>

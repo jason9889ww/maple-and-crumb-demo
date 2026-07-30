@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-label="Lemon blueberry cake with lemon glaze drizzle">
+  <defs>
+    <linearGradient id="lm-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fdf6e3"/>
+      <stop offset="1" stop-color="#f7ecd0"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="400" fill="url(#lm-bg)"/>
+  <circle cx="200" cy="196" r="150" fill="#ffffff" opacity=".45"/>
+
+  <ellipse cx="200" cy="330" rx="142" ry="26" fill="#000" opacity=".06"/>
+  <ellipse cx="200" cy="324" rx="138" ry="24" fill="#fffcf4"/>
+  <ellipse cx="200" cy="320" rx="112" ry="17" fill="#f4ecd9"/>
+
+  <!-- body -->
+  <path d="M118 176h164v130a14 14 0 0 1-14 14H132a14 14 0 0 1-14-14z" fill="#f6dfa6"/>
+  <rect x="118" y="212" width="164" height="15" fill="#fdf6e6"/>
+  <rect x="118" y="260" width="164" height="15" fill="#fdf6e6"/>
+  <rect x="118" y="176" width="22" height="144" fill="#fff" opacity=".28"/>
+  <!-- blueberries baked into crumb -->
+  <g fill="#5c6ba8" opacity=".85">
+    <circle cx="152" cy="196" r="5"/><circle cx="216" cy="200" r="4"/><circle cx="258" cy="192" r="5"/>
+    <circle cx="176" cy="244" r="4.5"/><circle cx="240" cy="248" r="4"/>
+    <circle cx="146" cy="292" r="5"/><circle cx="210" cy="296" r="4.5"/><circle cx="264" cy="288" r="4"/>
+  </g>
+
+  <!-- glaze -->
+  <path d="M110 176c0-13 11-22 24-22h132c13 0 24 9 24 22z" fill="#fffdf6"/>
+  <path d="M110 176h180v6H110z" fill="#fffdf6"/>
+  <path d="M136 180v26a9 9 0 0 0 18 0v-26z" fill="#fffdf6"/>
+  <path d="M186 180v40a9 9 0 0 0 18 0v-40z" fill="#fffdf6"/>
+  <path d="M238 180v22a9 9 0 0 0 18 0v-22z" fill="#fffdf6"/>
+  <ellipse cx="200" cy="156" rx="90" ry="12" fill="#fffefa"/>
+
+  <!-- lemon slices -->
+  <g transform="translate(166 140) rotate(-12)">
+    <circle r="20" fill="#f6cf5a"/>
+    <circle r="16" fill="#fbe79b"/>
+    <g stroke="#f6cf5a" stroke-width="2.4">
+      <path d="M0 0v-15"/><path d="M0 0v15"/><path d="M0 0h-15"/><path d="M0 0h15"/>
+      <path d="M0 0l-11-11"/><path d="M0 0l11 11"/><path d="M0 0l11-11"/><path d="M0 0l-11 11"/>
+    </g>
+  </g>
+  <g transform="translate(232 144) rotate(14)">
+    <circle r="17" fill="#eec24a"/>
+    <circle r="13.5" fill="#f9e295"/>
+    <g stroke="#eec24a" stroke-width="2.2">
+      <path d="M0 0v-12"/><path d="M0 0v12"/><path d="M0 0h-12"/><path d="M0 0h12"/>
+      <path d="M0 0l-9-9"/><path d="M0 0l9 9"/><path d="M0 0l9-9"/><path d="M0 0l-9 9"/>
+    </g>
+  </g>
+  <circle cx="200" cy="146" r="7" fill="#5c6ba8"/>
+  <circle cx="198" cy="143" r="2" fill="#8a95c4"/>
+  <path d="M204 132c10-10 20-8 24-2-8 4-17 5-24 2z" fill="#7c9473"/>
+
+  <circle cx="78" cy="122" r="5" fill="#eccf83" opacity=".9"/>
+  <circle cx="328" cy="108" r="6" fill="#e6c477" opacity=".8"/>
+  <circle cx="320" cy="250" r="4.5" fill="#e6c477" opacity=".6"/>
+  <circle cx="72" cy="240" r="4" fill="#eccf83" opacity=".7"/>
+</svg>
